@@ -2,3 +2,4 @@
 
 ***
 
+[How to create Windows binaries](https://github.com/KlausT/ccminer/wiki/How-to-create-binaries-under-Windows)
