@@ -5,5 +5,6 @@
 1. Open the file ccminer.sln with Visual Studio
 1. Select "Release" and "x64"
 1. In the Build menu click on Rebuild solution
-1. When it's done you can see `========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========` in the output window
-ccminer.exe has now been created
+1. When it's done you can see
+`========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========`
+in the output window. ccminer.exe has now been created
