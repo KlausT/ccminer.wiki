@@ -1,4 +1,4 @@
-1. Download [Visual Studio 2015 Community Edition](https://www.visualstudio.com/de/downloads/) and install it
+1. Download [Visual Studio 2015](https://my.visualstudio.com/Downloads?q=visual%20studio%202015&wt.mc_id=o~msft~vscom~older-downloads) and install it
 1. Download [Nvidia CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) and install it
 1. Reboot your system
 1. Download the [release source code](https://github.com/KlausT/ccminer/releases) or the [latest source code](https://github.com/KlausT/ccminer/archive/cuda9.zip) and unzip it
