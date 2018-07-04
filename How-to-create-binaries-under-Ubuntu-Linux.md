@@ -8,5 +8,5 @@
 * check if your system is using the Nvidia drivers
 
 ## Compile the source code:
-* Download the [release source code](https://github.com/KlausT/ccminer/releases) or the [latest source code](https://github.com/KlausT/ccminer/archive/cuda9.zip) and unzip it
+* Download the [release source code](https://github.com/KlausT/ccminer/releases) or the [latest source code](https://github.com/KlausT/ccminer/archive/windows.zip) and unzip it
 * ./build.sh
