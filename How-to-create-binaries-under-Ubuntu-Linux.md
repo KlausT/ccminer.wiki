@@ -3,7 +3,7 @@
 * sudo apt-get install libcurl4-openssl-dev
 * sudo apt-get install libjansson-dev
 * sudo apt-get install automake
-* Go to the [Nvidia download page](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64) and follow the instructions there
+* Go to the [Nvidia web page](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) and follow the instructions there
 * Reboot your system
 * check if your system is using the Nvidia drivers
 
