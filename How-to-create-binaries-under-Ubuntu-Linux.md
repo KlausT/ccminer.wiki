@@ -9,4 +9,4 @@
 
 ## Compile the source code:
 * Download the [release source code](https://github.com/KlausT/ccminer/releases) or the [latest source code](https://github.com/KlausT/ccminer/archive/windows.zip) and unzip it
-* ./build.sh
+* type `./build.sh` to make the binary
